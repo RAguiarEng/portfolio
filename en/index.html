@@ -27,16 +27,6 @@
   <link rel="alternate" hreflang="pt-BR" href="https://raguiar.eng.br/" />
   <link rel="alternate" hreflang="en" href="https://raguiar.eng.br/en/" />
 
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-W9BK12L6K0"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-
-    gtag('config', 'G-W9BK12L6K0');
-  </script>
-
 </head>
 
 <body>
@@ -79,7 +69,7 @@
 
       <div class="hero__text">
         <p class="hero__greeting">Hello, my name is</p>
-        <h1 class="hero__name">Rodrigo Aguiar</h1>
+        <h1 class="hero__name" id="page-heading" tabindex="-1">Rodrigo Aguiar</h1>
         <h2 class="hero__role">Process Automation Advisor</h2>
         <p class="hero__subtitle" style="margin-top: 0.5rem; opacity: 0.85;">
           20+ years in industrial processes and data analysis.<br>Eliminating repetitive manual work with n8n, AI, and the RSA Method.
@@ -376,6 +366,8 @@
         </a>
       </div>
 
+      <a class="footer__sub" href="privacy-policy.html">Privacy Policy</a>
+      <button type="button" class="cookie-settings" id="cookie-settings" aria-controls="cookie-notice" aria-expanded="false" hidden>Cookie preferences</button>
       <p class="footer__copy">&copy; 2026 Rodrigo Souza Aguiar · Jaraguá do Sul, SC, Brazil (GMT-3)</p>
     </div>
   </footer>
@@ -383,6 +375,17 @@
   <!-- Link to JavaScript file -->
   <script src="../js/script_hamburguer.js"></script>
 
+  <section class="cookie-notice" id="cookie-notice" aria-labelledby="cookie-title" hidden>
+    <h2 id="cookie-title">Analytics cookies</h2>
+    <p>With your permission, I use Google Analytics to measure visits to this page.</p>
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <div class="cookie-notice__actions">
+      <button type="button" class="btn btn--outline" id="cookie-reject">Reject</button>
+      <button type="button" class="btn btn--outline" id="cookie-accept">Accept</button>
+    </div>
+  </section>
+
+  <script src="../js/script_cookies.js" defer></script>
 </body>
 
 </html>

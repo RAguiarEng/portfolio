@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rodrigo S. Aguiar | Engenheiro de Dados e IA</title>
+  <title>Rodrigo S. Aguiar | Automação de Processos</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -22,16 +22,6 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://raguiar.eng.br/" />
   <meta property="og:image" content="https://raguiar.eng.br/images/Rodrigo_Chile.png" />
-
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-W9BK12L6K0"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-
-    gtag('config', 'G-W9BK12L6K0');
-  </script>
 
 </head>
 
@@ -75,7 +65,7 @@
 
       <div class="hero__text">
         <p class="hero__greeting">Olá, meu nome é</p>
-        <h1 class="hero__name">Rodrigo Aguiar</h1>
+        <h1 class="hero__name" id="page-heading" tabindex="-1">Rodrigo Aguiar</h1>
         <h2 class="hero__role">Assessor em Automação de Processos</h2>
         <p class="hero__subtitle" style="margin-top: 0.5rem; opacity: 0.85;">
           Mais de 20 anos em processos industriais e análise de dados.<br>Eliminando tarefas manuais repetitivas com n8n, IA e o Método RSA.
@@ -372,6 +362,8 @@
         </a>
       </div>
 
+      <a class="footer__sub" href="politica-de-privacidade.html">Política de Privacidade</a>
+      <button type="button" class="cookie-settings" id="cookie-settings" aria-controls="cookie-notice" aria-expanded="false" hidden>Preferências de cookies</button>
       <p class="footer__copy">&copy; 2026 Rodrigo Souza Aguiar · Jaraguá do Sul, SC, Brasil (GMT-3)</p>
     </div>
   </footer>
@@ -379,6 +371,17 @@
   <!-- Link para o arquivo JavaScript -->
   <script src="js/script_hamburguer.js"></script>
 
+  <section class="cookie-notice" id="cookie-notice" aria-labelledby="cookie-title" hidden>
+    <h2 id="cookie-title">Cookies de análise</h2>
+    <p>Com sua permissão, uso o Google Analytics para medir as visitas a esta página.</p>
+    <a href="politica-de-privacidade.html">Política de Privacidade</a>
+    <div class="cookie-notice__actions">
+      <button type="button" class="btn btn--outline" id="cookie-reject">Recusar</button>
+      <button type="button" class="btn btn--outline" id="cookie-accept">Aceitar</button>
+    </div>
+  </section>
+
+  <script src="js/script_cookies.js" defer></script>
 </body>
 
 </html>
